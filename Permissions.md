@@ -1,0 +1,1 @@
+At present MedicLog requires no permissions, however if it does then this page will describe the reason for each permission which is requested.
