@@ -12,11 +12,13 @@ Open the app, it should show your last readings, or some defaults if this is the
 
 You can either enter your current values into the various fields, or click the **-** and **+** buttons to lower or raise the indicated value.
 
+If some of the measurements are not available, for example if I am away with limited luggage space I might not take my scales with me, then there is a **x** (clear data) button, which will clear the measurement.
+
 Once all the values have been entered click **Save**, and you are done until the next you you need to record your measurements.
 
 ### Sending your data
 
-Click **Send** to send your data, to yourself or, for example, to your doctor. You will be offered a selection of apps which can be used to send your data. I use K9 Mail, and MedicLog has not been tested with other apps which may show up here. The default recipient for your data, and the Subject to be used can be set in Preferences.
+Click **Send** to send your data, to yourself or, for example, to your doctor. You will be offered a selection of apps which can be used to send your data. I use K9 Mail, and have tested with Gmail - apart from these MedicLog has not been tested with other apps which may show up here. The default recipient for your data, and the Subject to be used can be set in Preferences.
 
 ### Deleting your data
 
