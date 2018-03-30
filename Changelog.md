@@ -2,6 +2,18 @@
 
 Significant changes for each release, most recent at the top.
 
+## v0.2.2 - 2018-03-30
+
+History menu item now only displayed on Debug builds until the feature is ready.  Closes [#16](https://github.com/JohnLines/mediclog/issues/16)
+
+The main window now scrolls, allowing it to be used in landscape mode. Closes [#13](https://github.com/JohnLines/mediclog/issues/13)
+
+The Delete and Send buttons are now only displayed when there is a file to Send or Delete. Closes [#15](https://github.com/JohnLines/mediclog/issues/15)
+
+There is an additional Preferences item, Display Privacy Policy on each startup, which allows users to keep being reminded of the privacy policy. Closes [#14](https://github.com/JohnLines/mediclog/issues/14)
+
+
+
 ## V0.2.1 - 2018-03-22
 
 When a + or - button is clicked next to a cleared field, the field is set to a default value before the increment or decrement happens. Closes [#8](https://github.com/JohnLines/mediclog/issues/8)
