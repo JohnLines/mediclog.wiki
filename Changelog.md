@@ -2,6 +2,15 @@
 
 Significant changes for each release, most recent at the top.
 
+## v0.2.10 - 2021-12-14
+
+Spanish translation, thanks to Fabiola Maurice  and the [LikeButter](https://likebutter.app/) project
+
+## v0.2.9 - 2021-10-27
+
+Tweak the layout to make the fields more compact. Simple German translation (improved version from a real German speaker would be welcome)
+
+
 ## v0.2.2 - 2018-03-30
 
 History menu item now only displayed on Debug builds until the feature is ready.  Closes [#16](https://github.com/JohnLines/mediclog/issues/16)
