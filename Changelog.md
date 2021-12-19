@@ -2,6 +2,10 @@
 
 Significant changes for each release, most recent at the top.
 
+## v0.2.10 - 2021-12-19
+
+Fix a bug where sometimes the Send and Delete buttons were hidden
+
 ## v0.2.10 - 2021-12-14
 
 Spanish translation, thanks to Fabiola Maurice  and the [LikeButter](https://likebutter.app/) project
