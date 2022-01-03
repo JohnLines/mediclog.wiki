@@ -2,7 +2,11 @@
 
 Significant changes for each release, most recent at the top.
 
-## v0.2.10 - 2021-12-19
+## v0.2.12 - 2022-01-03
+
+Fix build error, and tidy main layout
+
+## v0.2.11 - 2021-12-19
 
 Fix a bug where sometimes the Send and Delete buttons were hidden
 
