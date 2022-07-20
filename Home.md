@@ -18,10 +18,12 @@ Once all the values have been entered click **Save**, and you are done until the
 
 ### Sending your data
 
-Click **Send** to send your data, to yourself or, for example, to your doctor. You will be offered a selection of apps which can be used to send your data. I use K9 Mail, and have tested with Gmail - which does not seem to attach the attachment. Apart from these MedicLog has not been tested with other apps which may show up here. The default recipient for your data, and the Subject to be used can be set in Preferences.
+Click **Send** to send your data, to yourself or, for example, to your doctor. You will be offered a selection of apps which can be used to send your data. I use [K9 Mail](https://k9mail.app/), and have tested with Gmail - which does not seem to attach the attachment. Apart from these MedicLog has not been tested with other apps which may show up here. The default recipient for your data, and the Subject to be used can be set in Preferences.
 
 ### Deleting your data
 
 The **Delete** button removes the data file in the private space used by the MedicLog app.
+
+From version 0.1.13 there is a "Trucate" option, as well as "Cancel" and "Yes" behind the ** Delete** button. This allows you to keep only the last 31 records, the same as the History size, and should be used (assuming you are interested in preserving that data) after a successful **Send** operation.
 
 ![Main Screen](https://github.com/JohnLines/mediclog/blob/master/doc/screens/mainscreen.png)
