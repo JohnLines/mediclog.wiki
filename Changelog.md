@@ -2,6 +2,14 @@
 
 Significant changes for each release, most recent at the top.
 
+## v0.2.13 - 2022-07-27
+
+The Delete command now has a Truncate option which deletes all but the last 31 entries. If your data is important to you, then you should Save it before using this,  and check that the Save worked.
+
+In the History display blank comment lines can be suppressed and the time a reading was taken need not be displayed
+
+
+
 ## v0.2.12 - 2022-01-03
 
 Fix build error, and tidy main layout
