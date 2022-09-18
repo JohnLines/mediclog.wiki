@@ -18,7 +18,7 @@ Once all the values have been entered click **Save**, and you are done until the
 
 ### Sending your data
 
-Click **Send** to send your data, to yourself or, for example, to your doctor. You will be offered a selection of apps which can be used to send your data. I use [K9 Mail](https://k9mail.app/), and have tested with Gmail - which does not seem to attach the attachment. Apart from these MedicLog has not been tested with other apps which may show up here. The default recipient for your data, and the Subject to be used can be set in Preferences.
+Click **Send** to send your data, to yourself or, for example, to your doctor. You will be offered a selection of apps which can be used to send your data. I use [K9 Mail](https://k9mail.app/), and have tested with Gmail. Apart from these MedicLog has not been tested with other apps which may show up here. The default recipient for your data, and the Subject to be used can be set in Preferences.
 
 ### Deleting your data
 
