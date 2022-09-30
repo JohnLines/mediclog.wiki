@@ -2,6 +2,10 @@
 
 Significant changes for each release, most recent at the top.
 
+## v0.2.14 - 2022-09-30
+
+Pulse Oximeter support, enabled by a checkbox in Preferences.
+
 ## v0.2.13 - 2022-07-27
 
 The Delete command now has a Truncate option which deletes all but the last 31 entries. If your data is important to you, then you should Save it before using this,  and check that the Save worked.
