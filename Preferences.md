@@ -6,4 +6,7 @@ Whether the time is stored as [UTC](https://en.wikipedia.org/wiki/Coordinated_Un
 
 At present there is no flag in the data which indicates which was used, although I tend to use the Comments field for a note to say something like 'Now in Greece' or 'Return from Greece' if I have gone to a different Time Zone.
 
-![Preferences page](https://github.com/JohnLines/mediclog/blob/master/doc/screens/preferences.png)
+The 'Do you want to record Pulse Oximeter Results' adds a couple of fields to the main window to record Oxygen Saturation at Rest and after an short period of activity.
+
+
+![Preferences page](https://github.com/JohnLines/mediclog/blob/master/docs/screens/preferences.png?raw=true)
