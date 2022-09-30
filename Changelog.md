@@ -4,7 +4,7 @@ Significant changes for each release, most recent at the top.
 
 ## v0.2.14 - 2022-09-30
 
-Pulse Oximeter support, enabled by a checkbox in Preferences.
+Pulse Oximeter support, enabled by a checkbox in Preferences. Uses the [Data Format](https://github.com/JohnLines/mediclog/wiki/Data-format) 1.1
 
 ## v0.2.13 - 2022-07-27
 
