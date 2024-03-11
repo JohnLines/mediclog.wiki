@@ -1,6 +1,6 @@
 Welcome to the mediclog wiki!
 
-Mediclog is an Android App for recording medical or health information - specifically Blood Pressure, Temperature and Weight - on an Android device.
+Mediclog is an Android App for recording medical or health information - specifically Blood Pressure, Temperature and Weight - on an Android device. It is available on [F-Droid](https://en.wikipedia.org/wiki/F-Droid) at https://f-droid.org/en/packages/org.paladyn.mediclog/ and on the [Google Play Store](https://en.wikipedia.org/wiki/Google_Play) at https://play.google.com/store/apps/details?id=org.paladyn.mediclog
 
 It has an emphasis on privacy and simplicity, in the current version it does not require any permissions. If any do become required the reason for them and the impact will be described in the Permissions page.
 
