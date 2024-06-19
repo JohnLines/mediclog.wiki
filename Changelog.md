@@ -2,6 +2,10 @@
 
 Significant changes for each release, most recent at the top.
 
+## v0.2.17 - 2024-06-19
+
+Internal restructuring, adding a Measurement class for consistency in how measurements are handled. The time stamp for a saved record is now when it was saved, rather than when the app was opened of the screen last displayed.
+
 ## v0.2.14 - 2022-09-30
 
 Pulse Oximeter support, enabled by a checkbox in Preferences. Uses the [Data Format](https://github.com/JohnLines/mediclog/wiki/Data-format) 1.1
