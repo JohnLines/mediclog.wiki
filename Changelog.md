@@ -2,6 +2,16 @@
 
 Significant changes for each release, most recent at the top.
 
+## v0.2.19 - 2026-01-31
+
+Option to prepend the date to the name of the file being sent - e.g. 2026-01-31-mediclog.txt
+
+Send and Delete button, to send the mediclog and truncate to the size of the history buffer.
+
+## v0.2.18 - 2025-06-06
+
+Update displayed time when Save, move Save preferences to their own screen
+
 ## v0.2.17 - 2024-06-19
 
 Internal restructuring, adding a Measurement class for consistency in how measurements are handled. The time stamp for a saved record is now when it was saved, rather than when the app was opened of the screen last displayed.
